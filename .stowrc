@@ -1,0 +1,10 @@
+--target=~/.config
+--ignore=.stowrc
+--ignore=DS_Store
+--ignore=atuin/*
+--ignore=git
+--ignore=global
+--ignore=gradle
+--ignore=install
+--ignore=gen-italics-terminfo.sh
+--ignore=scripts

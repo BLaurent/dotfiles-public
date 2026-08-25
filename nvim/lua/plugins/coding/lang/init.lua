@@ -1,0 +1,8 @@
+require("plugins.coding.lang.cpp")
+require("plugins.coding.lang.docker")
+require("plugins.coding.lang.go")
+require("plugins.coding.lang.js")
+require("plugins.coding.lang.lua")
+require("plugins.coding.lang.python")
+require("plugins.coding.lang.rust")
+require("plugins.coding.lang.ts")

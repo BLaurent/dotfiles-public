@@ -1,0 +1,6 @@
+require("plugins.ui.blink-indent")
+require("plugins.ui.helpview")
+require("plugins.ui.lualine")
+require("plugins.ui.noice")
+require("plugins.ui.tmux-navigator")
+require("plugins.ui.diagnostics")

@@ -1,0 +1,103 @@
+return {
+  {
+    filetypes = { "sh", "bash" },
+    mason = { "bashls" },
+    formatter = { "shfmt" },
+    treesitter = { "bash" },
+  },
+  {
+    filetypes = { "c", "cpp", "objc", "objcpp", "cuda" },
+    mason = { "clangd" },
+    formatter = { "clang-format" },
+    dap = { "codelldb" },
+    treesitter = { "c", "cpp", "objc", "cuda" },
+  },
+  {
+    filetypes = { "rs" },
+    formatters = { "rustfmt" },
+    mason = { "rust_analyzer", "bacon_ls" },
+    lsp_ignore = { "rust_analyzer", "bacon_ls" },
+    treesitter = { "rust" },
+  },
+  {
+    filetypes = { "*" },
+    mason = { "copilot" },
+  },
+  {
+    filetypes = { "dockerfile" },
+    mason = { "dockerls" },
+    treesitter = { "dockerfile" },
+  },
+  {
+    filetypes = {
+      "javascript",
+      "javascriptreact",
+      "javascript.jsx",
+      "typescript",
+      "typescriptreact",
+      "typescript.tsx",
+    },
+    lsp = { "fallow" },
+    formatter = { "oxfmt" },
+    dap = { "js" },
+    treesitter = { "javascript", "typescript", "tsx" },
+  },
+  {
+    filetypes = { "go", "gomod", "gowork", "gotmpl" },
+    mason = { "gopls" },
+    formatter = { "goimports" },
+    treesitter = { "go", "gomod", "gowork", "gotmpl" },
+  },
+  {
+    filetypes = { "json", "jsonc" },
+    mason = { "jsonls" },
+    formatter = { "jq" },
+    treesitter = { "json" },
+  },
+  {
+    filetypes = { "yaml", "yml" },
+    mason = { "yamlls" },
+    treesitter = { "yaml" },
+  },
+  {
+    filetypes = { "helm", "yaml.helm-values" },
+    mason = { "helm_ls" },
+    treesitter = { "helm" },
+  },
+  {
+    filetypes = { "lua" },
+    mason = { "lua_ls" },
+    formatter = { "stylua" },
+    treesitter = { "lua" },
+  },
+  {
+    filetypes = { "markdown", "markdown.mdx" },
+    mason = { "marksman" },
+    formatter = { "oxfmt", "deno_fmt", stop_after_first = true },
+    treesitter = { "markdown", "markdown_inline" },
+  },
+  {
+    filetypes = { "python" },
+    mason = { "pyright", "ruff" },
+    formatter = { "ruff_format" },
+    treesitter = { "python" },
+  },
+  {
+    filetypes = { "toml" },
+    mason = { "taplo" },
+    formatter = { "taplo" },
+    treesitter = { "toml" },
+  },
+  {
+    filetypes = {
+      "javascript",
+      "javascriptreact",
+      "javascript.jsx",
+      "typescript",
+      "typescriptreact",
+      "typescript.tsx",
+    },
+    mason = { "vtsls" },
+    treesitter = {},
+  },
+}

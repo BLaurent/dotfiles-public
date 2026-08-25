@@ -1,0 +1,16 @@
+screen-256color.terminfo.bak
+screen-256color.terminfo.bak
+vim/.vim/.netrwhist
+yarn/.config/yarn/global/node_modules
+yarn/.config/yarn/global/yarn-error.log
+vim/.vim/plugged
+vim/.vim/sessions
+xterm-256color.terminfo.bak
+gen-italics-terminfo.sh
+vim/.vim/autoload/
+tmux/dot-tmux/plugins/*
+tmux/dot-tmux/notify/*
+.opencode/**
+opencode/logs
+.DS_Store
+.cachebro/
